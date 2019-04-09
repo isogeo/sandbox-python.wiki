@@ -8,7 +8,7 @@
 
 * [Compétences développées](https://github.com/isogeo/sandbox-python/wiki/Comp%C3%A9tences-d%C3%A9velopp%C3%A9es)
 
-* Gestion du Projet
+* [Gestion du projet](https://github.com/isogeo/sandbox-python/wiki/Gestion-du-projet)
 
 ## Développement
 
