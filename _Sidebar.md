@@ -1,12 +1,12 @@
-## Sommaire ##
+# Sommaire
 
-#Global#
+## Global
 
 *Présentation et historique
 
 *Gestion du Projet
 
-#Développement#
+## Développement
 
 *Environnement
 
