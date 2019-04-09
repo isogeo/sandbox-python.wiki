@@ -2,12 +2,12 @@
 
 ## Global
 
-*Présentation et historique
+* Présentation et historique
 
-*Gestion du Projet
+* Gestion du Projet
 
 ## Développement
 
-*Environnement
+* Environnement
 
-*Structure du code
+* Structure du code
