@@ -2,7 +2,7 @@
 
 ## Global
 
-* Présentation et historique
+* [Présentation et historique](https://github.com/isogeo/sandbox-python/wiki/Pr%C3%A9sentation-et-historique#pr%C3%A9sentation-et-historique)
 
 * Gestion du Projet
 
