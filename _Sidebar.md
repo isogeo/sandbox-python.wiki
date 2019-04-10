@@ -4,14 +4,14 @@
 
 ## Global
 
-* [Présentation et historique](presentation)
+* [Présentation et historique](Présentation)
 
-* [Compétences développées](competences)
+* [Compétences développées](Compétences)
 
-* [Gestion du projet](gestion)
+* [Gestion du projet](Gestion)
 
 ## Développement
 
-* [Environnement](environnement)
+* [Environnement](Environnement)
 
-* [Structure du code](structure)
+* [Structure du code](Structure)
