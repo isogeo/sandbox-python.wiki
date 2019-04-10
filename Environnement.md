@@ -8,9 +8,9 @@
 
 ### Environnement :
 * Environnement virtuel via virtualenv : 
-< pip install virtual env>
+'< pip install virtual env>
 < python -m venv .virtualenv>
-< .virtualenv/Scripts/activate>
+< .virtualenv/Scripts/activate>'
 
 * Installation du package isogeo-pysdk :
-< pip install isogeo_pysdk>
+'< pip install isogeo_pysdk>'
