@@ -4,7 +4,7 @@
 
 ## Global
 
-* [Présentation et historique](Présentation)
+* [Présentation du projet](Présentation)
 
 * [Compétences développées](Compétences)
 
@@ -12,6 +12,6 @@
 
 ## Développement
 
-* [Environnement](Environnement)
+* [Environnement de développement](Environnement)
 
-* [Structure du code](Structure)
+* [Structure du code](Code)
