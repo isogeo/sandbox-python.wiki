@@ -8,6 +8,7 @@
 
 ### Environnement :
 * Environnement virtuel via virtualenv : 
+<<<<<<< HEAD
 ```powershell
 pip install virtual env
 python -m venv .virtualenv
