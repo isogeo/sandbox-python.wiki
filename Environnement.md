@@ -9,7 +9,6 @@
 ### Environnement :
 * Création de l'environnement virtuel via virtualenv : 
 ```powershell
-pip install virtual env
 python -m venv .virtualenv
 .virtualenv\Scripts\activate
 ```
