@@ -7,7 +7,7 @@
 * Un fichier json d'authentification Isogeo (du type client_secrets.json)
 
 ### Environnement :
-* Environnement virtuel via virtualenv : 
+* Création de l'environnement virtuel via virtualenv : 
 ```powershell
 pip install virtual env
 python -m venv .virtualenv
