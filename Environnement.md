@@ -16,5 +16,5 @@ python -m venv .virtualenv
 
 * Installation du package isogeo-pysdk :
 ```powershell
-pip install isogeo_pysdk
+pip install isogeo-pysdk
 ```
