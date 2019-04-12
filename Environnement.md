@@ -18,3 +18,7 @@ python -m venv .virtualenv
 ```powershell
 pip install isogeo-pysdk
 ```
+
+### Recommandation :
+
+Utiliser Visual Studio Code comme IDE
