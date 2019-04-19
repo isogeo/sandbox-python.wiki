@@ -12,7 +12,7 @@ Dossier contenant le [module de connexion à l'API Isogeo](https://github.com/is
 
 ## Dossier `ui`
 
-Dossier contenant le [module permettant de générer l'interface utilisateur](https://github.com/isogeo/sandbox-python/blob/dev-v2/ui/ui_objs.py) du moteur de recherche. Cette interface et générée grâce au package [tkinter](https://docs.python.org/3/library/tk.html) et contient des widgets permettant à l'utilisateur de filtrer les requêtes faites à l'API Isogeo.
+Dossier contenant le [module permettant de générer l'interface utilisateur](https://github.com/isogeo/sandbox-python/blob/dev-v2/ui/ui_objs.py) du moteur de recherche. Cette interface et générée grâce au package [tkinter](https://docs.python.org/3/library/tk.html) et contient des widgets permettant à l'utilisateur de filtrer les requêtes faites à l'API Isogeo en choisissant certaines valeurs de champs de métadonnées.
 
 ## Fichier `main_search_engine.py`
 
