@@ -16,4 +16,4 @@ Dossier contenant le [module permettant de générer l'interface utilisateur](ht
 
 ## Fichier `main_search_engine.py`
 
-Script à lancer pour générer le moteur de recherche. Il fait appel aux modules [ui_objs](https://github.com/isogeo/sandbox-python/blob/dev-v2/ui/ui_objs.py) et [api_client](https://github.com/isogeo/sandbox-python/blob/dev-v2/api/api_client.py) pour connecter l'interface graphique à l'API isogeo afin de constituer le moteur de recherche.
+Script à lancer pour générer le moteur de recherche. Il fait appel aux modules [ui_objs](https://github.com/isogeo/sandbox-python/blob/dev-v2/ui/ui_objs.py) et [api_client](https://github.com/isogeo/sandbox-python/blob/dev-v2/api/api_client.py) pour connecter l'interface graphique à l'API Isogeo afin de constituer le moteur de recherche.
