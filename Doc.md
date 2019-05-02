@@ -12,7 +12,7 @@
 pip install sphinx
 ```
 
-### Générer la documentation au format `.html`
+### Générer les fichiers `.rst`
 
 * Executer la commande suivante pour se placer au niveaux du dossier `docs`:
 
@@ -20,8 +20,8 @@ pip install sphinx
 cd .\docs
 ```
 
-* Executer la commande suivante pour générer la documentation à partir des fichiers `.rst` pésents dans `docs\source` :
+* Executer la commande suivante pour générer les fichiers `.rst` dans `docs\source` :
 
 ```powershell
-.\make.bat html
+sphinx-apidoc -e -f -M -o .\source\_apidoc ../isogeo_search_engine/
 ```
